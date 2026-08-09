@@ -2,181 +2,111 @@
 
 # Bardan Karki
 
-### Software Engineer · Full-Stack · AI & Computer Vision
+### Software Engineer · Full-Stack & AI · React • Next.js • Python • FastAPI • Computer Vision
 
-Building practical software systems from **frontend to backend, infrastructure to AI**.
+Building full‑stack systems and applying computer vision where it solves real engineering problems — from architecture through implementation and deployment.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge)](https://karki-portfolio-forge.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/bardan-karki-84715927a/)
-[![GitHub](https://img.shields.io/badge/GitHub-bardan8586-181717?style=for-the-badge\&logo=github)](https://github.com/bardan8586)
+[Portfolio](https://karki-portfolio-forge.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/bardan-karki-84715927a/)
 
 </div>
 
 ---
 
-## 👋 About
+## About
 
-I'm a **Software Engineer** focused on building full-stack applications and increasingly complex systems that combine software engineering with AI.
-
-My work spans **React and Next.js applications, Python/FastAPI backends, APIs, cloud infrastructure, computer vision, real-time systems, and AI-powered products**.
-
-I enjoy taking an idea from a rough problem → architecture → implementation → deployment, while keeping the underlying system understandable, maintainable, and useful.
+I design and build full‑stack software systems with a focus on backend APIs, real‑time data flows, and applied computer vision. My work combines practical software engineering (frontend, backend, data, infra) with targeted AI/CV components when they reduce risk or add measurable capability.
 
 ---
 
-## 🧩 What I Build
+## Engineering focus
 
-<table>
-<tr>
-<td width="25%" align="center">
-
-### 💻
-
-**Full-Stack**
-
-React
-Next.js
-TypeScript
-Node.js
-
-</td>
-<td width="25%" align="center">
-
-### ⚙️
-
-**Backend**
-
-Python
-FastAPI
-REST APIs
-WebSockets
-
-</td>
-<td width="25%" align="center">
-
-### 🧠
-
-**AI / CV**
-
-PyTorch
-YOLO
-OpenCV
-Object Tracking
-
-</td>
-<td width="25%" align="center">
-
-### ☁️
-
-**Infrastructure**
-
-AWS
-Docker
-Nginx
-Linux
-
-</td>
-</tr>
-</table>
+- Full-Stack Systems  
+- Backend APIs & data modeling (REST, WebSockets)  
+- Real‑Time Applications & streaming data  
+- Computer Vision & applied AI (detection, tracking, analysis)  
+- API integrations & service architecture  
+- Cloud & infrastructure (containerisation, deployment patterns)
 
 ---
 
-## 🚀 Featured Work
+## Selected work
 
-### 🏖️ Beach Assistant
+1. Beach-Assistant — AI-assisted beach safety monitor  
+   - What: Computer‑vision system for swimmer detection, multi‑object tracking, trajectory and risk analysis with a live monitoring interface.  
+   - Engineering problem: End‑to‑end pipeline connecting CV inference → tracking → risk scoring → backend → WebSocket frontend.  
+   - Key tech: Python (YOLOv8, OpenCV), ByteTrack, FastAPI, React, WebSockets, MongoDB  
+   - Repo: https://github.com/bardan8586/Beach-Assistant
 
-**AI-assisted beach safety monitoring and computer vision**
+2. ResQVision — Operator console prototype for coastal rescue coordination  
+   - What: Frontend prototype (map-first console) demonstrating an operator workflow, camera coverage visualization, and simulated CV feeds and alerts.  
+   - Engineering problem: Product UX + frontend visualization for geospatial + CV outputs; demonstrates mapping, interactive UI and simulated operational flows. AI/CV elements in the prototype are simulated; AI integration is planned.  
+   - Key tech: React, Vite, Tailwind, Mapbox GL  
+   - Repo: https://github.com/bardan8586/resqvision
 
-A computer-vision system exploring swimmer detection, multi-object tracking, scene analysis, trajectory analysis and risk signals through a real-time monitoring interface.
+3. ASA-Chatbot — Chat + voice assistant with admin panel  
+   - What: Chatbot system combining text chat integrations and a voice (VAPI) assistant, plus an admin panel and backend webhooks.  
+   - Engineering problem: Integrating third‑party LLM/voice APIs with a backend, webhooks and an admin workflow.  
+   - Key tech: Node.js, Express, frontend JavaScript, VAPI/Chatbase integrations  
+   - Repo: https://github.com/bardan8586/ASA-Chatbot
 
-**Python · YOLO · OpenCV · FastAPI · React · WebSockets · MongoDB**
+4. Image Comparison (OpenCV) — Image similarity web tool  
+   - What: Flask + OpenCV app for image comparison with multiple similarity metrics and visualizations (SSIM, PSNR, feature matching).  
+   - Engineering problem: Implementing and exposing image similarity algorithms via a web interface for analysis and QC tasks.  
+   - Key tech: Python, Flask, OpenCV, NumPy  
+   - Repo: https://github.com/bardan8586/Image-Comaprision-Open-CV-
 
-→ [View project](https://github.com/bardan8586/Beach-Assistant)
+5. restaurant_app — Reservation system (Flask + MySQL)  
+   - What: Web-based restaurant reservation system with booking, admin dashboard and a MySQL-backed data model. (University assessment project.)  
+   - Engineering problem: Backend design, database schema, role-based access and a working integration between UI and persistent storage.  
+   - Key tech: Python, Flask, SQLAlchemy, MySQL  
+   - Repo: https://github.com/bardan8586/restaurant_app
 
----
-
-### 🏢 Fancy Enterprise
-
-**Full-stack e-commerce application**
-
-A full-stack commerce application exploring product management, authentication, APIs and modern web application architecture.
-
-**JavaScript · React · Node.js**
-
-→ [View project](https://github.com/bardan8586/Fancy-Enterprise)
-
----
-
-### 🖼️ Image Comparison with OpenCV
-
-**Computer vision image analysis**
-
-A Python/OpenCV project exploring image comparison and computer-vision techniques.
-
-**Python · OpenCV · Computer Vision**
-
-→ [View project](https://github.com/bardan8586/Image-Comaprision-Open-CV-)
-
----
-
-## 🛠️ Technology
-
-### Languages
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square\&logo=postgresql\&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=next.js\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)
-
-### Backend & APIs
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-111827?style=flat-square)
-![WebSockets](https://img.shields.io/badge/WebSockets-111827?style=flat-square)
-
-### AI & Computer Vision
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111827?style=flat-square)
-
-### Cloud & Infrastructure
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazonaws\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square\&logo=nginx\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
+6. Fancy-Enterprise — Full‑stack e‑commerce exploration  
+   - What: Full‑stack commerce application exploring product management, authentication and API patterns.  
+   - Engineering problem: Web application architecture and API-driven product features.  
+   - Key tech: JavaScript, React, Node.js  
+   - Repo: https://github.com/bardan8586/Fancy-Enterprise
 
 ---
 
-## 🔭 Currently
+## Technology
 
-* Building and improving **full-stack production systems**
-* Exploring **AI-powered applications and computer vision**
-* Working with **real-time data and event-driven architectures**
-* Learning how to design systems that scale beyond the prototype stage
+Languages  
+TypeScript · JavaScript · Python · SQL
+
+Frontend  
+React · Next.js · Redux · Tailwind CSS
+
+Backend & APIs  
+FastAPI · Node.js · REST APIs · WebSockets
+
+AI / Computer Vision  
+PyTorch · YOLO · OpenCV · Object Tracking
+
+Cloud / Infrastructure  
+AWS · Docker · Nginx · Linux
+
+(Technologies shown here are based on repositories and profile projects. Specific usage is documented in each project repo.)
 
 ---
 
-## 📌 Engineering Philosophy
+## Currently
 
-> **Build the simplest system that solves the real problem — then make it reliable.**
+- Improving and hardening full‑stack systems that connect real‑time data and AI inference to user interfaces.  
+- Working on applied computer vision projects (detection, tracking, trajectory analysis) and integrating CV outputs into backend and frontend pipelines.  
+- Practicing reliable deployment patterns (containers, infra automation) and cleaner developer experience for reviewers.
 
-I care about understanding the problem behind the feature, making sensible architectural decisions, and writing software that another engineer can actually maintain.
+---
+
+## Engineering philosophy
+
+Understand the problem → design a simple, testable system → implement iteratively → make the system reliable and maintainable.  
+I prioritise clear interfaces, defensible assumptions, and honest status reporting (what is production‑ready vs prototype).
 
 ---
 
 <div align="center">
 
-### Let's build something useful.
-
-[Portfolio](https://karki-portfolio-forge.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/bardan-karki-84715927a/) · [GitHub](https://github.com/bardan8586)
+Portfolio · LinkedIn
 
 </div>
